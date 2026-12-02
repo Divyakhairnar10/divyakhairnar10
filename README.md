@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hi, I'm Divya Khairnar 👋
 
-<!--
-**Divyakhairnar10/divyakhairnar10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI/ML Engineer | Computer Engineering Diploma Student
 
-Here are some ideas to get you started:
+I'm currently pursuing a **Diploma in Computer Engineering under MSBTE, India**. I'm passionate about technology, programming, Artificial Intelligence, and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My goal is to develop strong technical skills, solve challenging problems, and build innovative real-world applications.
+
+### 👩‍💻 About Me
+- 🎓 Currently pursuing a Diploma in Computer Engineering (MSBTE).
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 💻 Learning programming and software development.
+- 🧠 Improving my problem-solving and analytical skills.
+- 🏗️ Team Leader of **NestNova**, an AI-powered smart home construction cost prediction and builder recommendation system.
+- 🌍 Aspiring to build an international career in AI/ML Engineering.
+
+### 🛠️ Technologies & Tools
+
+**Programming & Web Development**
+- Python
+- HTML
+- CSS
+- JavaScript
+- React
+
+**Backend & Database**
+- Flask
+- MySQL
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+
+### 📚 Currently Learning
+- Python Programming
+- Data Structures and Algorithms (DSA)
+- Mathematics for Machine Learning
+- Machine Learning Fundamentals
+- Problem Solving
+
+### 🚀 Featured Project
+
+**NestNova – AI-Powered Smart Home Construction Cost Prediction & Builder Recommendation System**
+
+A project focused on helping users estimate home construction costs and find suitable builders based on their requirements.
+
+### 🎯 Career Goal
+
+To become a highly skilled AI/ML Engineer, work with leading global technology companies, and build technology that solves real-world problems.
+
+### 🤝 Connect With Me
+
+- GitHub: [@divyakhairnar10](https://github.com/divyakhairnar10)
+
+---
+
+⭐ *Learn. Build. Solve. Improve. Repeat.*
